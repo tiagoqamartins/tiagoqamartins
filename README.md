@@ -7,7 +7,7 @@ Sou um Analista de QA em transição para a área de tecnologia, trazendo comigo
 - 🔭 Atualmente trabalhando com: **Testes Manuais, de API e Gestão de Bugs**.
 - 🌱 Estudando: **Automação de testes com Cypress e JavaScript**.
 - 🛠️ Tecnologias de Dados: **SQL e PostgreSQL**.
-- 🐍 Automação e Scripting: **Python**.
+- 🐍 Automação e Scripting: **Python e JavaScript**.
 
 ---
 
@@ -27,15 +27,6 @@ Sou um Analista de QA em transição para a área de tecnologia, trazendo comigo
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
-
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tiagoqamartins&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoqamartins&layout=compact&langs_count=7&theme=radical"/>
 </p>
 
 ---
