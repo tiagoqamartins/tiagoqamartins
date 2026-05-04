@@ -35,7 +35,7 @@ Sou um Analista de QA em transição para a área de tecnologia, trazendo comigo
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tiagoqamartins&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_AQUI&layout=compact&langs_count=7&theme=radical"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoqamartins&layout=compact&langs_count=7&theme=radical"/>
 </p>
 
 ---
